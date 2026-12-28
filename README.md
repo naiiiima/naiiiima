@@ -1,6 +1,10 @@
 # Hi, I'm Naima
 
-Electrical Engineering student interested in embedded systems and IoT.
+I’m currently pursuing an engineering degree in Electrical Engineering at the National Engineering School of Monastir, Tunisia.
+
+My interests lie in embedded systems, industrial automation, electrical power systems and emerging technologies.
+
+I’m always open to connecting with engineers, industry professionals and organisations in Tunisia and internationally to exchange knowledge and explore opportunities.
 
 ## What I'm working on
 
@@ -9,7 +13,7 @@ Electrical Engineering student interested in embedded systems and IoT.
 
 ## Skills
 
-Arduino (C++), ESP8266, MQTT, Node-RED, I2C sensors
+Arduino (C++), ESP8266, MQTT, Node-RED, I2C sensors, LoRa, Internet of Things (IoT), Communication Protocols, Embedded Systems, Microcontrollers, Programming, Python, SQL, SQLite, VHDL, MPLAB, Qt Designer, Qt Creator, ModelSim, Thonny
 
 ## Currently learning
 
