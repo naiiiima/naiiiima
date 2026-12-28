@@ -1,6 +1,6 @@
 # Hi, I'm Naima
 
-Currently pursuing an engineering degree in Electrical Engineering at the National Engineering School of Monastir, Tunisia, interested in embedded systems, industrial automation and electrical power systems.
+Currently pursuing an engineering degree in Electrical Engineering at the National Engineering School of Monastir - Tunisia, interested in embedded systems, industrial automation and electrical power systems.
 
 Open to connecting with engineers and organisations, and to internship opportunities.
 
