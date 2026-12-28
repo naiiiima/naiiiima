@@ -1,6 +1,6 @@
 # Hi, I'm Naima
 
-Currently pursuing an engineering degree in Electrical Engineering at the National Engineering School of Monastir - Tunisia, interested in embedded systems and IoT.
+Currently pursuing an engineering degree in Electrical Engineering at the National Engineering School of Monastir - Tunisia, interested in embedded systems.
 
 Open to connecting with engineers and organisations, and to internship opportunities.
 
@@ -15,7 +15,7 @@ Arduino (C++), ESP8266, MQTT, Node-RED, I2C sensors, LoRa, Internet of Things (I
 
 ## Currently learning
 
-more about embedded Systems, IoT, Robotics and Industrial Automation
+more about embedded Systems, IoT, and Robotics. 
 
 ## Contact
 
