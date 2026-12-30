@@ -2,8 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=800&lines=Hi,+I'm+Naima+Karkni;Electrical+Engineering+Student;Embedded+Systems+%7C+IoT+%7C+Industrial+Automation)](https://github.com/naiiiima)
 
-![Profile Views](https://komarev.com/ghpvc/?username=naiiiima&label=Profile+Views&color=6366f1&style=flat-square)
-![Followers](https://img.shields.io/github/followers/naiiiima?label=Followers&style=flat-square&color=6366f1)
+
 
 </div>
 
