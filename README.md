@@ -13,12 +13,9 @@
 
 I'm an Electrical Engineering student at the **National Engineering School of Monastir**, Tunisia.
 
-My interests lie in embedded systems, industrial automation, electrical power systems and emerging technologies. I learn by building projects and documenting them.
-
-- **Education:** National Engineering School of Monastir, Tunisia
-- **Interests:** Embedded systems, IoT, industrial automation, electrical power systems
-- **Latest project:** IoT Weather Station (ESP8266, DHT22, BMP180, LCD, MQTT, Node-RED)
-- **Open to:** connecting with engineers and organisations in Tunisia and abroad, and to internship opportunities
+My interests lie in embedded systems, industrial automation, electrical power systems and emerging technologies.
+I learn by building projects and documenting them.
+Eager to connect with engineers across the globe and actively seeking internship opportunities to contribute and grow.
 
 ---
 
