@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%" alt="">
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=800&lines=Hi,+I'm+Naima+Karkni;Electrical+Engineering+Student;Embedded+Systems+%7C+IoT+%7C+Industrial+Automation)](https://github.com/naiiiima)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=800&lines=Hi,+I'm+Naima+Karkni;Electrical+Engineering+Student;Embedded+Systems+%7C+IoT+%7C+Robotics)](https://github.com/naiiiima)
 
 
 
