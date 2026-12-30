@@ -1,3 +1,4 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" width="100%" alt="">
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=800&lines=Hi,+I'm+Naima+Karkni;Electrical+Engineering+Student;Embedded+Systems+%7C+IoT+%7C+Industrial+Automation)](https://github.com/naiiiima)
@@ -70,7 +71,16 @@ My interests lie in embedded systems, industrial automation, electrical power sy
 
 [![GitHub](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/naiiiima/iot-weather-station-esp8266)
 
----
+## GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=naiiiima&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naiiiima&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=naiiiima&theme=tokyonight&hide_border=true" alt="GitHub streak">
+</p>
 
 ## Connect With Me
 
@@ -85,3 +95,4 @@ My interests lie in embedded systems, industrial automation, electrical power sy
 **Electrical Engineering Student | Embedded Systems | IoT | Open to internship opportunities**
 
 </div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="">
