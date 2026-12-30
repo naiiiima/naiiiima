@@ -65,16 +65,7 @@ Eager to connect with engineers across the globe and seeking internship opportun
 
 [![GitHub](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat-square&logo=github)](https://github.com/naiiiima/iot-weather-station-esp8266)
 
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=naiiiima&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naiiiima&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=naiiiima&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</p>
+---
 
 ## Connect With Me
 
