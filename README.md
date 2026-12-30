@@ -77,7 +77,7 @@ Eager to connect with engineers across the globe and seeking internship opportun
 
 <div align="center">
 
-**Electrical Engineering Student | Embedded Systems | IoT | Open to internship opportunities**
+**Electrical Engineering Student | Embedded Systems | IoT | Robotics | Open to internship opportunities**
 
 </div>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="">
