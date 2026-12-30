@@ -12,7 +12,6 @@
 ## About Me
 
 I'm an Electrical Engineering student at the **National Engineering School of Monastir**, Tunisia.
-My interests lie in embedded systems, IoT, and Robotics.
 Eager to connect with engineers across the globe and seeking internship opportunities.
 
 ---
